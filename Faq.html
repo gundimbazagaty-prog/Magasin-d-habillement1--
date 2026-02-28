@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>FAQ</title>
+  <style>
+    /* Style global */
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fafafa;
+      color: #333;
+    }
+    header, footer {
+      background-color: #3498db;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #2980b9;
+      overflow: hidden;
+      text-align: center;
+    }
+    nav a {
+      display: inline-block;
+      padding: 14px 20px;
+      color: white;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+    nav a:hover {
+      background-color: #1abc9c;
+    }
+    main {
+      padding: 20px;
+      animation: fadeIn 1s ease-in-out;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    #backToTop {
+      display: none;
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background-color: #3498db;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .faq-section {
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Foire aux questions (FAQ)</h1>
+    <img src="AC.JPG" alt="Photo illustrative du Shop">
+    <nav>
+      <a href="Accueil.html">Accueil</a>
+      <a href="A propos.html">À propos</a>
+      <a href="Services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="Faq.html">FAQ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="faq-section">
+      <h2>Questions courantes</h2>
+
+      <h3>Questions sur les produits</h3>
+      <ul>
+        <li>Est-ce que ce produit est disponible ?</li>
+        <li>Quels sont les matériaux / ingrédients ?</li>
+        <li>Est-ce que vous avez d'autres couleurs / tailles ?</li>
+        <li>Ce produit est-il en solde ?</li>
+        <li>Est-ce que c’est garanti ?</li>
+      </ul>
+
+      <h3>Questions sur les prix et paiements</h3>
+      <ul>
+        <li>Quels sont les moyens de paiement acceptés ?</li>
+        <li>Est-ce que je peux payer en plusieurs fois ?</li>
+        <li>Est-ce que vous faites des réductions ?</li>
+      </ul>
+
+      <h3>Questions sur la livraison</h3>
+      <ul>
+        <li>Combien coûte la livraison ?</li>
+        <li>En combien de temps je reçois ma commande ?</li>
+        <li>Est-ce que je peux suivre mon colis ?</li>
+      </ul>
+
+      <h3>Questions sur les retours</h3>
+      <ul>
+        <li>Puis-je échanger ou retourner un article ?</li>
+        <li>Combien de temps j’ai pour retourner un produit ?</li>
+        <li>Comment se passe un remboursement ?</li>
+      </ul>
+    </section>
+
+    <section class="faq-section">
+      <h2>À propos de Kal's Shop</h2>
+      <p>Bienvenue chez Kal's House Shop Service ! Nous sommes un magasin proposant des produits pour la maison, la décoration, et bien plus. Découvrez notre histoire, nos valeurs et nos engagements.</p>
+
+      <img src="THALIA.JPG" alt="Photo illustrative">
+
+      <h3>Nos conseils</h3>
+      <ul>
+        <li>Les essentiels pour votre maison</li>
+        <li>Tendances décoratives de l'année</li>
+        <li>Conseils d’entretien pour votre maison</li>
+        <li>DIY : Personnalisez votre espace</li>
+        <li>L'importance du service client</li>
+        <li>Événements et promotions</li>
+        <li>Interviews avec des designers locaux</li>
+        <li>Inspiration écologique : produits durables</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Kal's Shop - Tous droits réservés.</p>
+  </footer>
+
+  <button id="backToTop" title="Retour en haut">↑</button>
+
+  <script>
+    const backToTop = document.getElementById("backToTop");
+    window.onscroll = () => {
+      backToTop.style.display = document.documentElement.scrollTop > 200 ? "block" : "none";
+    };
+    backToTop.onclick = () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+  </script>
+</body>
+</html>
